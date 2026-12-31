@@ -1,7 +1,7 @@
 id = "overload_core"
 kind = "native-mod"
 name = "OverloadCore"
-summary = "Modular native server core for Horizon Server 26.4.1: 20 modules (auth, perms, economy, essentials, protect, display, menus, shop, auction, 2D/web map, chat tools, AI control plane/MCP) with a public SDK, SQLite storage and opt-in security."
+summary = "Modular native server core for Horizon 26.4.1: 20 modules, public SDK, SQLite storage, opt-in security."
 description = """
 OverloadCore is a modular native server core for Horizon Server 26.4.1 (Minecraft Java 26.4.1). It ships 20 modules: auth (Argon2id), permissions (groups/nodes/wildcards), economy (integer cents, BEGIN IMMEDIATE), essentials (homes/warps/tpa), protect (CoreProtect-like rollback), display (Tab/sidebar/chat), menus (native chest GUIs), shop & auction, 2D map with read-only web map, chat filter/translate, locale, updates, pregen, resourcepack, antibot/antigrief, admin (roles, break-glass, sudo step-up), and a local AI control plane with MCP bridge.
 
@@ -14,8 +14,8 @@ owners = ["NullSignal-Studios"]
 owner_ids = [302098152]
 license = "MIT"
 source = "https://github.com/NullSignal-Studios/OverloadCore"
-pubkey = "RWQhgqTYnFeSIyZ7aNI7ghjmUUDCUiduNzPc1rtruqT0GITVG0SPirHn"
-categories = ["utility", "management", "server"]
+key = "RWQhgqTYnFeSIyZ7aNI7ghjmUUDCUiduNzPc1rtruqT0GITVG0SPirHn"
+categories = ["utility", "management"]
 tags = ["server-core", "economy", "permissions", "protection", "map", "ai", "mcp", "sqlite", "rust"]
 
 [[versions]]
@@ -24,4 +24,8 @@ published = "2026-12-31"
 game = "26.4.1"
 file = "overload_core-1.4.1.hmod"
 sha256 = "b94cdf463ba38e843d614e40dd858c62a15a9ece1c716b53c9179bc9010d216c"
+signature = """untrusted comment: signature from minisign secret key
+RUQhgqTYnFeSI6OPfIILzPIeNFLb9ZI1dTdEVZSgVn78R5GtLf+i7fcoIOAeixqk3mE3C9+kEmadjBxJzXplXthhh7BqRWZXIAY=
+trusted comment: timestamp:1798719000	file:overload_core-1.4.1.hmod	hashed
+mOalRY/HJWQ+y5CZlNAqPhEfA0R2NeMVfzDbikU+3UPv7V9H73aJ/zg64gtVGV90/X6fgbN1oqOVhTUD4diRDQ=="""
 changelog = "v1.4.1: patch release — inlined web_index.html into the map web module (fixes package build), docs updates. 20 modules, 66 unit tests, 0 warnings."

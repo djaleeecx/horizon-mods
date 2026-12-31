@@ -13,6 +13,7 @@ authors = ["NullSignal-Studios"]
 owners = ["NullSignal-Studios"]
 owner_ids = [302098152]
 license = "MIT"
+icon = "icons/overload_core.png"
 source = "https://github.com/NullSignal-Studios/OverloadCore"
 key = "RWQhgqTYnFeSIyZ7aNI7ghjmUUDCUiduNzPc1rtruqT0GITVG0SPirHn"
 categories = ["utility", "management"]

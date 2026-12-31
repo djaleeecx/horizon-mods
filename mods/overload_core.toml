@@ -26,9 +26,9 @@ version = "1.4.1"
 published = "2026-12-31"
 game = "26.4.1"
 file = "overload_core-1.4.1.hmod"
-sha256 = "b94cdf463ba38e843d614e40dd858c62a15a9ece1c716b53c9179bc9010d216c"
+sha256 = "7ac69acf8eaa14252c1449080f129db08563f43553a2a3fa2ecaf4faacfc13c3"
 signature = """untrusted comment: signature from minisign secret key
-RUQhgqTYnFeSI6OPfIILzPIeNFLb9ZI1dTdEVZSgVn78R5GtLf+i7fcoIOAeixqk3mE3C9+kEmadjBxJzXplXthhh7BqRWZXIAY=
-trusted comment: timestamp:1798719000	file:overload_core-1.4.1.hmod	hashed
-mOalRY/HJWQ+y5CZlNAqPhEfA0R2NeMVfzDbikU+3UPv7V9H73aJ/zg64gtVGV90/X6fgbN1oqOVhTUD4diRDQ=="""
+RUQhgqTYnFeSIy22YWiak7toXNkivw3hstq5nchRzA/DCgRewe9rH4c0SKrLb6fZAJyXgUVRIjUXEJ8FZaLXXQTWmmsl2ZUTEAM=
+trusted comment: timestamp:1798725785	file:overload_core.hmod	hashed
+jjDs1c0rwu3glm96p4XlcbN8LXQUWAXQ8MLAfRlzJZEtfLUVyubCh4NmUYvtIlv3LQQlLiaRXG24PV57yWhOCw=="""
 changelog = "v1.4.1: patch release — inlined web_index.html into the map web module (fixes package build), docs updates. 20 modules, 66 unit tests, 0 warnings."
